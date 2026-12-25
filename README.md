@@ -1,62 +1,87 @@
-# 🌟 Full-Stack Developer
 
-### Hi there! I'm a passionate **Full Stack Web Developer** with a knack for building robust and scalable web applications. I specialize in both frontend and backend technologies, delivering top-tier services to clients and contributing to exciting projects.
+![Header](https://capsule-render.vercel.app/api?type=venom&height=220&text=ASIM%20MAZARI&fontSize=65&color=0:080F24,100:123B8C&fontColor=FFFFFF&stroke=3B82F6&animation=fadeIn&desc=AI%20ENGINEERING%20%7C%20SAAS%20%7C%20FULL%20STACK&descSize=16&descAlignY=72)
 
-## 🚀 What I Do
+<h3 align="center">Senior Software Engineer · AI Engineer · SaaS Developer</h3>
 
-- 🌐 **Web Development:** Crafting dynamic and responsive websites with modern technologies.
-- 🔧 **Full Stack Development:** Building complete web applications from scratch to deployment.
-- 💼 **Freelancing:** Offering top-notch services for diverse web development needs.
-- 📚 **Constant Learner:** Always staying updated with the latest tools and frameworks.
+<p align="center">
+  <b>Engineering Intelligence. Building Scalable Digital Products.</b>
+</p>
 
-## 🛠️ Tech Stack
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=14&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+AI-Powered+Applications;Engineering+Scalable+SaaS+Platforms;Developing+Modern+Backend+Systems;Turning+Ideas+Into+Digital+Products" />
+</p>
 
-### Frontend Development
-- **Frameworks & Libraries:** 
-  - ReactJS, Next.js, VueJS
-- **State Management:** 
-  - Redux Toolkit, MobX
-- **Styling & UI:** 
-  - HTML5, CSS3, Tailwind CSS, Material UI, PrimeReact
+---
 
-### Backend Development
-- **Backend & Databases:** 
-  - Node.js, MongoDB, Firebase, PHP
-- **API Development & Integration:** 
-  - RESTful APIs, GraphQL, Axios
+## ◈ ABOUT ME
 
-### Languages
-- **Proficient in:**
-  - JavaScript (ES6+), TypeScript, PHP, Java, C++
+Senior Software Engineer with **4+ years of experience** in full-stack development, backend architecture, AI integration and SaaS engineering.
 
-## 📈 Key Libraries and Tools I Work With
-- Redux Toolkit, MobX
-- React Flow
-- Axios
-- Firebase Authentication & Firestore
-- Mongoose (MongoDB)
-  
-## 💻 Projects & Experience
+Passionate about building intelligent applications, scalable systems and production-ready digital products using modern technologies.
 
-Over the years, I've had the pleasure of working on a wide variety of projects ranging from **personal websites** to **enterprise-level applications**. Whether it's designing intuitive UIs or building powerful APIs, I thrive in delivering high-quality code.
+## ◈ ENGINEERING FOCUS
 
-You can check out some of my projects here:
+**01 / AI ENGINEERING**
 
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| [Project 1](#) | Appointment Booking Widget | React.js, Material Ui, MobX |
-| [Project 2](#) | A powerful E-Commerce platform  | Next.js, graphQl , Tailwind CSS | Material Ui
-| [Project 3](#) |  A powerful plateform for story building | Next.js , React Flow ,Redux Toolkit ,Tailwind CSS |
+AI Applications · LLMs · AI Agents · RAG · OpenAI Integration · Intelligent Automation
 
-## 🌱 Currently Learning
-I’m always eager to learn new technologies and improve my current skills. Right now, I’m exploring:
-- WebSockets for real-time communication
-- Serverless architecture using AWS Lambda
-- Advanced TypeScript and design patterns
+**02 / SAAS DEVELOPMENT**
 
-## 📫 Let's Connect
-I'm always open to new opportunities and collaborations. Feel free to reach out if you'd like to work together or just chat about the latest in web development.
+Multi-Tenant Platforms · SaaS Architecture · Subscription Systems · Business Applications
 
-- **Email:** [asimmazari9@gmail.com](asimmazari9@gmail.com)
-- **LinkedIn:** [www.linkedin.com/in/asim-mazari-20b703169/](www.linkedin.com/in/asim-mazari-20b703169/)
+**03 / FULL-STACK ENGINEERING**
 
+React · Next.js · TypeScript · Node.js · Python · FastAPI
+
+**04 / CLOUD & BACKEND**
+
+REST APIs · GraphQL · Microservices · PostgreSQL · MongoDB · Docker · AWS
+
+---
+
+## ◈ TECHNOLOGY ECOSYSTEM
+
+**FRONTEND**
+
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,vue,redux,ts,js,tailwind,materialui)
+
+**BACKEND & API**
+
+![Backend](https://skillicons.dev/icons?i=nodejs,express,nestjs,python,fastapi,php,graphql)
+
+**DATABASE & INFRASTRUCTURE**
+
+![Infrastructure](https://skillicons.dev/icons?i=mongodb,postgres,mysql,firebase,redis,aws,cloudflare,docker,linux,git,github)
+
+**AI ECOSYSTEM**
+
+`OpenAI API` · `LLMs` · `AI Agents` · `RAG` · `AI Automation`
+
+**PROGRAMMING LANGUAGES**
+
+`JavaScript` · `TypeScript` · `Python` · `PHP` · `Java` · `C++`
+
+---
+
+## ◈ WHAT I BUILD
+
+- AI-powered applications and intelligent assistants.
+- Scalable SaaS platforms and multi-tenant systems.
+- LLM-integrated products and AI automation workflows.
+- Modern full-stack applications and business platforms.
+- High-performance APIs and cloud-based systems.
+
+---
+
+## ◈ CONNECT WITH ME
+
+[![Email](https://img.shields.io/badge/EMAIL-Contact-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asimmazari9@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asim-mazari-20b703169/)
+
+---
+
+<p align="center">
+  <b>ENGINEER INTELLIGENCE. BUILD INNOVATION. SCALE IMPACT.</b>
+</p>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:123B8C,100:080F24&height=100&section=footer)
